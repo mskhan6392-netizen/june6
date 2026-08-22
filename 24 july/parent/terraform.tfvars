@@ -3,6 +3,10 @@ khan1 = {
     name     = "rg1"
     location = "eastus"
   }
+  rg2 = {
+    name     = git status
+    location = "eastus"
+}
 }
 khan2 = {
   vnet1 = {
